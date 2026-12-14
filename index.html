@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowCare - Skincare Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">GlowCare 🌸</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#tips">Tips</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Love Your Skin,<br>Glow Every Day!</h1>
+        <p>Discover the beauty of healthy skin with our
+        amazing skincare collection.</p>
+        <a href="#products" class="btn">Explore Products</a>
+    </div>
+</section>
+
+<section id="products">
+    <h2>Our Skincare Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Face Cream">
+            <h3>Face Cream</h3>
+            <p>Hydrate and nourish your skin.</p>
+            <button onclick="buy('Face Cream')">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500" alt="Face Serum">
+            <h3>Face Serum</h3>
+            <p>Give your skin extra care.</p>
+            <button onclick="buy('Face Serum')">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=500" alt="Face Wash">
+            <h3>Face Wash</h3>
+            <p>Clean your face gently.</p>
+            <button onclick="buy('Face Wash')">Shop Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="tips" id="tips">
+    <h2>Daily Skincare Tips ✨</h2>
+    <p>🌸 Wash your face gently.</p>
+    <p>🌸 Apply moisturizer daily.</p>
+    <p>🌸 Use SPF 30 or higher sunscreen.</p>
+    <p>🌸 Drink enough water.</p>
+</section>
+
+<section class="about" id="about">
+    <h2>About GlowCare</h2>
+    <p>
+        Welcome to GlowCare! Our goal is to help everyone
+        understand skincare and build healthy skincare habits.
+        Every skin deserves love and care.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 GlowCare | All Rights Reserved 🌸</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
